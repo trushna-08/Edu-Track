@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: edutrack-backend
+    runtime: docker
+    plan: free
+    rootDir: edu-track-backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /batches/test
+    envVars:
+      - key: MONGODB_URI
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
