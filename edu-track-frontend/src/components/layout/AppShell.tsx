@@ -4,6 +4,7 @@ import { GraduationCap } from 'lucide-react';
 import { Sidebar } from './Sidebar';
 import { MobileNav } from './MobileNav';
 import { ThemeToggle } from './ThemeToggle';
+import { Footer } from './Footer';
 
 const SIDEBAR_STORAGE_KEY = 'edutrack-sidebar-collapsed';
 
@@ -63,10 +64,12 @@ export function AppShell({ children }: { children: ReactNode }) {
         <main
           id="main-content"
           tabIndex={-1}
-          className="w-full flex-1 px-4 pb-[calc(theme(spacing.bottom-nav)+2rem)] pt-6 focus:outline-none sm:px-6 md:pb-12 md:pt-8 lg:px-8 xl:px-10 2xl:px-12"
+          className="w-full flex-1 px-4 pb-8 pt-6 focus:outline-none sm:px-6 md:pb-12 md:pt-8 lg:px-8 xl:px-10 2xl:px-12"
         >
           {children}
         </main>
+
+        <Footer withMobileNavOffset />
       </div>
 
       {/* Mobile bottom navigation */}

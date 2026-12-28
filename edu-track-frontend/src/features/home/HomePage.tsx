@@ -10,6 +10,7 @@ import {
   X,
 } from 'lucide-react';
 import { ThemeToggle } from '@/components/layout/ThemeToggle';
+import { Footer } from '@/components/layout/Footer';
 import { Card, CountUp, StatusBadge } from '@/components/ui';
 import {
   buttonInteraction,
@@ -554,24 +555,7 @@ export function HomePage() {
         </section>
       </main>
 
-      {/* Footer: fades up with small stagger */}
-      <footer className="border-t border-accent/15 bg-accent px-4 py-6 text-center text-accent-foreground sm:px-6 lg:px-10 xl:px-12 dark:border-border dark:bg-surface dark:text-ink-muted">
-        <motion.div
-          variants={stagger}
-          initial="hidden"
-          whileInView="visible"
-          viewport={VIEWPORT_ONCE}
-          className="mx-auto flex max-w-[1360px] flex-wrap items-center justify-center gap-x-2 gap-y-1 text-sm opacity-90"
-        >
-          <motion.span variants={fadeUp} className="font-semibold">
-            EduTrack
-          </motion.span>
-          <motion.span variants={fadeUp} aria-hidden="true">
-            ·
-          </motion.span>
-          <motion.span variants={fadeUp}>Batch and student management</motion.span>
-        </motion.div>
-      </footer>
+      <Footer />
     </div>
   );
 }

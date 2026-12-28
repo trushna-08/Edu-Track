@@ -43,6 +43,12 @@
     --color-danger-text: 153 27 27;
     --color-danger-border: 254 202 202;
 
+    /* Footer */
+    --color-footer-bg: 11 20 66;            /* #0B1442 */
+    --color-footer-fg: 255 255 255;         /* #FFFFFF */
+    --color-footer-muted: 201 203 224;      /* #C9CBE0 */
+    --color-footer-border: 42 52 104;       /* subtle divider on #0B1442 */
+
     color-scheme: light;
   }
 
@@ -84,6 +90,12 @@
     --color-danger-bg: 92 22 28;
     --color-danger-text: 254 202 202;
     --color-danger-border: 130 34 42;
+
+    /* Footer */
+    --color-footer-bg: 7 10 26;             /* #070A1A */
+    --color-footer-fg: 255 255 255;         /* #FFFFFF */
+    --color-footer-muted: 201 203 224;      /* #C9CBE0 */
+    --color-footer-border: 32 39 70;        /* subtle divider on #070A1A */
 
     color-scheme: dark;
   }

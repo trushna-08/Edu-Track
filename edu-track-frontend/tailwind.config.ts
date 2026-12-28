@@ -39,6 +39,12 @@ const config: Config = {
           subtle: 'rgb(var(--color-accent-subtle) / <alpha-value>)',
           foreground: 'rgb(var(--color-accent-fg) / <alpha-value>)',
         },
+        footer: {
+          DEFAULT: 'rgb(var(--color-footer-bg) / <alpha-value>)',
+          foreground: 'rgb(var(--color-footer-fg) / <alpha-value>)',
+          muted: 'rgb(var(--color-footer-muted) / <alpha-value>)',
+          border: 'rgb(var(--color-footer-border) / <alpha-value>)',
+        },
         status: {
           active: {
             bg: 'rgb(var(--color-status-active-bg) / <alpha-value>)',
