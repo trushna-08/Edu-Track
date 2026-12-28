@@ -16,21 +16,20 @@ public class StudentController {
         this.studentRepository = studentRepository;
     }
 
-    // GET all students
     @GetMapping
     public List<StudentEntity> getAllStudents() {
         return studentRepository.findAll();
     }
 
-    // GET students by batch id
     @GetMapping("/batch/{batchId}")
     public List<StudentEntity> getStudentsByBatch(@PathVariable String batchId) {
         return studentRepository.findByBatchId(batchId);
     }
 
-    // POST new student
     @PostMapping
     public StudentEntity createStudent(@RequestBody StudentEntity student) {
+        // Ensure creation always inserts a new document rather than overwriting an existing id.
+        student.setId(null);
         return studentRepository.save(student);
     }
 }

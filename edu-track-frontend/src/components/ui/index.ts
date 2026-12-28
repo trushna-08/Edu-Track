@@ -1,6 +1,6 @@
 export { Badge, StatusBadge, type BadgeProps, type BadgeTone } from './Badge';
 export { Button, type ButtonProps, type ButtonSize, type ButtonVariant } from './Button';
-export { Card, CardContent, CardDescription, CardHeader, CardTitle, type CardProps } from './Card';
+export { Card, CardDescription, CardHeader, CardTitle, type CardProps } from './Card';
 export { CountUp, type CountUpProps } from './CountUp';
 export { EmptyState, type EmptyStateProps } from './EmptyState';
 export { ErrorState, type ErrorStateProps } from './ErrorState';

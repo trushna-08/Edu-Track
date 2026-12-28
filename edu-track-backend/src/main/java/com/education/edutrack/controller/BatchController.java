@@ -16,19 +16,21 @@ public class BatchController {
         this.batchRepository = batchRepository;
     }
 
-    // GET all batches
     @GetMapping
     public List<BatchEntity> getAllBatches() {
         return batchRepository.findAll();
     }
 
-    // POST new batch
     @PostMapping
     public BatchEntity createBatch(@RequestBody BatchEntity batch) {
+        // Ensure creation always inserts a new document rather than overwriting an existing id.
+        batch.setId(null);
+        if (batch.getTotalStudents() == null) {
+            batch.setTotalStudents(0);
+        }
         return batchRepository.save(batch);
     }
 
-    // Simple test
     @GetMapping("/test")
     public String test() {
         return "Batch controller working!";
