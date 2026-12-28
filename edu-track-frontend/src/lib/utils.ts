@@ -103,11 +103,6 @@ export function getTodayIsoDate(): string {
   return `${year}-${month}-${day}`;
 }
 
-export function getBatchLabel(batch: Batch | undefined | null): string {
-  if (!batch) return 'Unknown batch';
-  return safeText(batch.name, 'Unnamed batch');
-}
-
 export function resolveBatchName(
   batchId: string | null | undefined,
   batchMap: Map<string, Batch>,
